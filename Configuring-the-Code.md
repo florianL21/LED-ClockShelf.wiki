@@ -49,6 +49,6 @@ Now you should be at a point where your system should at least compile and displ
 If you want to change how a certain number is displayed you will have to go to the file `/lib/SevenSegment/SevenSegment.cpp`. On the top here you will find an array which is used to configure which segments to turn on for displaying a certain number. 
 For example, some people prefer to have the bottom segment turn off when displaying a "9" so if you wanted to do that (My code turns the bottom segment on for 9 by default) you just simply remove the "MiddleBottomSegment" value from the array at it's 9th position.
 
-Be aware that if you alter the looks of the digits you will have to also alter the animation that is used to morph the digits. You can find how to configure animations [here]()
+Be aware that if you alter the looks of the digits you will have to also alter the animation that is used to morph the digits. You can find how to configure animations [here](https://github.com/florianL21/LED-ClockShelf/wiki/Tweaking-and-adding-animations)
 
 if you just want to change the speed of how long it takes to morph one digit into another you can do that in the file `/lib/DisplayManager/Animations.cpp` by changing the define there.
