@@ -27,7 +27,7 @@ Open up the file that is provided with the code and take a look at this schema:
 Here you can see how I wired up my LEDs. The order of the segments is important and always has to be the same as they are wired.
 
 First it makes sense to look at the arrays called `SegmentPositions` and `SegmentDisplayModes`. You will have to think about to which seven segment display each single segment belongs. Imagine this: 
-![Display modes diagram]()
+![Display modes diagram](https://github.com/florianL21/LED-ClockShelf/blob/master/doc/images/SevenSegmentDisplayDiagramm.png)
 
 As you can see, in my example there are 3 full sized displays, 3 half sized displays (the ones with just the horizontal segments) and 1 segment which can only display a 1. If you take into account the way I wired the LEDs on the graphic above you can see that the first segment in my strip is the middle bottom segment of the second display from the left which is a "Half display" This is why the first entry in the `SegmentPositions` array is `SevenSegment::MiddleBottomSegment`. Just go through them one by one, think about which display they belong to and what their position is within their display.
 <br>
