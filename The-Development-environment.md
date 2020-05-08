@@ -5,12 +5,12 @@ It is free, easy to install, really powerful and almost as easy to use as the Ar
 1. Install VSCode from the official microsoft page [here.](https://code.visualstudio.com/)
 To make things a bit easier you can enable the right click menut entry option during the VSCode installation.
 2. Start VSCode and install PlatforIO from the extention menu in the sidebar. 
-![](placeholder)
+![](https://github.com/florianL21/LED-ClockShelf/blob/master/doc/images/PlatformIO-Install.jpg)
 3. Now download or clone the code from github, and put it to your hard drive. (Unzip it if you downloaded it)
-4. navigate to the folder where you put your code and right click to open the Context mneu and choose open VVSCode here:
-![](placeholder)
+4. navigate to the folder where you put your code and right click to open the Context menu and choose open VVSCode here:
+![](https://github.com/florianL21/LED-ClockShelf/blob/master/doc/images/Open-VSCode.jpg)
 5. After waiting for all the plugins to load you should see a PlatformIO button in your sidebar. Click on it and choose Libraries:
-![](placeholder)
+![](https://github.com/florianL21/LED-ClockShelf/blob/master/doc/images/PlatformIO-Libraries.jpg)
 6. From here install the following libraries:
  * "Blynk" by Volodymyr Shymanskyy
  * "FastLED" by Daniel Garcia
