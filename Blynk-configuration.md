@@ -1,0 +1,7 @@
+The blynk configuration I am using is pretty basic but it still provides a way to select the color and brightness for the hours and minutes displays and also the interior lights.
+
+My setup looks like this and if you didn't change the code you will have to make sure that you are also outputting to the same virtual pins:
+![Pin configuration](https://github.com/florianL21/LED-ClockShelf/blob/master/doc/images/BlynkAppSetup.jpg)
+
+I have set my controls to merge the colors,so you will have to do the same. An additional nice feature to have is to update the clock every 100ms while you are changing the color to see it changing in real time on the shelf itself:
+![RG control settings](https://github.com/florianL21/LED-ClockShelf/blob/master/doc/images/BlynkControlSettings.jpg)
