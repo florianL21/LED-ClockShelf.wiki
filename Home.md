@@ -14,4 +14,4 @@ The whole codebase is highly modular and configurable and can be tweaked exactly
 # Where to start:
 1. [Install the developement environment and all needed libraries](https://github.com/florianL21/LED-ClockShelf/wiki/The-Development-environment)
 2. [Configure the code to fit your needs](https://github.com/florianL21/LED-ClockShelf/wiki/Configuring-the-Code)
-3. Understanding, modifying and crating Animations
+3. [Understanding, modifying and crating Animations](https://github.com/florianL21/LED-ClockShelf/wiki/Tweaking-and-adding-animations)
