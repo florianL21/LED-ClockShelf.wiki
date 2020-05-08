@@ -1,7 +1,7 @@
 I designed the code for maximal flexibility. So it is split into multiple parts which I will call units that have one very distinct purpose to them.
 
 # Short overview of the units
- - The main unit: brings together all other units and combines them to make the clock work. Also responsible for Blynk and WIFI init and handling all cyclic tasks.
+ - The main unit: brings together all other units and combines them to make the clock work. Also responsible for Blynk and WIFI init and handling all cyclic tasks. The in app blynk config can be found [here](https://github.com/florianL21/LED-ClockShelf/wiki/Blynk-configuration)
  - SevenSegment: This is the unit that is responsible for managing one seven segment display. It contains code for displaying numbers on the leds.
  - DisplayManager: Contains code to bring together multiple SevenSegment units in order to manage all of them at once through one object. This also contains the initialization functions for the segments.
  - Aminator: Responsible for handling animation stages and playing, pausing resetting animations that can be added to any class that inherits the AnimatableObject class.
