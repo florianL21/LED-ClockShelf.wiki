@@ -11,12 +11,12 @@ I designed the code for maximal flexibility. So it is split into multiple parts 
 In order to get the SW up and running for your particular use case you will have to configure a few things.
 I will go over them in an order that makes sense to keep it as clear as possible. 
 ## Step 1
-Configure the general feature set that you would like. For that open the `/src/main.cpp` file and on top of it you will find a bunch of defines complete with an explanation of what they do. You can choose whether you would like to use Blynk to control your lights from the smartphone, enable or disable OTA updates to make the update process a little easier after the first flash.
+Configure the general feature set that you would like. For that open the `/include/Configuration.h` file and in it you will find a bunch of defines complete with an explanation of what they do. You can choose whether you would like to use Blynk to control your lights from the smartphone, enable or disable OTA updates to make the update process a little easier after the first flash.
 
 IMPORTANT: The OTA update feature does not provide a fool proof method of updating the controller. If you upload a wrong configuration and the micro controller crashes you will need to resort to flashing the controller using a cable.
 
 ## Step 2
-Open the file `/lib/DisplayManager/DisplayManager.h` and look at the defines at the beginning. You have to specify here how many leds you use per segment, how many segments there are in total and so on. Everything is explained there in code.
+Also in the same file you have to specify how many leds you use per segment, how many segments there are in total and so on. Everything is explained there in code.
 
 ## Step 3
 This is the most critical and hardest to understand. You will need to configure the configuration arrays in the file `/lib/DisplayManager/DisplayConfiguration.cpp`
