@@ -19,7 +19,7 @@ IMPORTANT: The OTA update feature does not provide a fool proof method of updati
 Also in the same file you have to specify how many leds you use per segment, how many segments there are in total and so on. Everything is explained there in code.
 
 ## Step 3
-This is the most critical and hardest to understand. You will need to configure the configuration arrays in the file `/lib/DisplayManager/DisplayConfiguration.cpp`
+This is the most critical and hardest to understand. You will need to configure the configuration arrays in the file `/src/DisplayManager/DisplayConfiguration.cpp`
 These arrays tell the system how you wired up your LEDs.
 Open up the file that is provided with the code and take a look at this schema:
 ![Connection diagram](https://github.com/florianL21/LED-ClockShelf/blob/master/doc/images/ConnectionDiagramm.png)
@@ -46,9 +46,9 @@ So for example, the first segment in my code is the middle bottom segment of the
 ## Step 4 (optional)
 Now you should be at a point where your system should at least compile and display something. Everything onward from here are additional steps and are not needed if you are not concerned with altering the looks of Digits or animations.
 
-If you want to change how a certain number is displayed you will have to go to the file `/lib/SevenSegment/SevenSegment.cpp`. On the top here you will find an array which is used to configure which segments to turn on for displaying a certain number. 
+If you want to change how a certain number is displayed you will have to go to the file `/src/SevenSegment/SevenSegment.cpp`. On the top here you will find an array which is used to configure which segments to turn on for displaying a certain number. 
 For example, some people prefer to have the bottom segment turn off when displaying a "9" so if you wanted to do that (My code turns the bottom segment on for 9 by default) you just simply remove the "MiddleBottomSegment" value from the array at it's 9th position.
 
 Be aware that if you alter the looks of the digits you will have to also alter the animation that is used to morph the digits. You can find how to configure animations [here](https://github.com/florianL21/LED-ClockShelf/wiki/Tweaking-and-adding-animations)
 
-if you just want to change the speed of how long it takes to morph one digit into another you can do that in the file `/lib/DisplayManager/Animations.cpp` by changing the define there.
+if you just want to change the speed of how long it takes to morph one digit into another you can do that in the file `/src/DisplayManager/Animations.cpp` by changing the define there.
