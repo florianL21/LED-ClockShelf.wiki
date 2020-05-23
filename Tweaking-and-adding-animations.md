@@ -2,8 +2,8 @@ All animations are highly adjustable. First let's talk about the animations that
 <br>
 <br>
 The most important animations in the system are the ones that are responsible for morphing one digit into another to provide a smooth transition.
-These animations are defined in the file `/lib/SevenSegment/SegmentTransitions.cpp`
-But there is one additional animation that I provide with my code, and that is the startup loading animation. This animation can be found in the file `/lib/SevenSegment/SevenSegment.h` but it basically works exactly the same as the others.
+These animations are defined in the file `/src/SevenSegment/SegmentTransitions.cpp`
+But there is one additional animation that I provide with my code, and that is the startup loading animation. This animation can be found in the file `/src/DisplayManager/Animations.cpp` but it basically works exactly the same as the others.
 
 # Changing animations
 An animation consists of the following essentials:
