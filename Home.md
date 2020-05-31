@@ -1,7 +1,7 @@
 # LED-ClockShelf
 
 This is the software of a variation of the LED clock from [here.](https://www.instructables.com/id/How-to-Build-a-Giant-Hidden-Shelf-Edge-Clock/)
-With some reconfiguration it should be possible to use this code also for the original version.
+You can find a reconfigured version *which is still considered beta* that should work pretty much out of the box on [this branch](https://github.com/florianL21/LED-ClockShelf/tree/diy-machines-version). Thanks to diy-Machines for testing my code on the one and only original.
 
 I decided to code it completely from scratch as I wanted to use an ESP32 instead of the Arduino Nano and RTC that is used in the original project.
 This enables some cool features like smartphone app control, OTA updates and fetching of the time using the internet.
