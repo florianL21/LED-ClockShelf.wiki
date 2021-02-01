@@ -11,8 +11,11 @@ Further animations can be easily added and existing animation can be adjusted to
 
 The whole codebase is highly modular and configurable and can be tweaked exactly to your liking.
 
+1. [Wiring](https://github.com/florianL21/LED-ClockShelf/wiki/Wiring)
+2. [Install the development environment and all needed libraries](https://github.com/florianL21/LED-ClockShelf/wiki/The-Development-environment)
+# Starting points for Version 2.0:
+TBD
 
 # Starting points for Version 1.0 of this project:
-1. [Install the development environment and all needed libraries](https://github.com/florianL21/LED-ClockShelf/wiki/The-Development-environment)
-2. [Configure the code to fit your needs](https://github.com/florianL21/LED-ClockShelf/wiki/Configuring-the-Code)
-3. [Understanding, modifying and crating Animations](https://github.com/florianL21/LED-ClockShelf/wiki/Tweaking-and-adding-animations)
+3. [Configure the code to fit your needs](https://github.com/florianL21/LED-ClockShelf/wiki/Configuring-the-Code)
+4. [Understanding, modifying and crating Animations](https://github.com/florianL21/LED-ClockShelf/wiki/Tweaking-and-adding-animations)
